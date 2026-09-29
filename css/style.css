@@ -1,0 +1,21 @@
+h1{
+    color: #618985;
+    font-family: verdana, arial;
+    font-size: 48px;
+}
+body {
+    font-size: 18px;
+    color: #414535;
+    font-family: Times, arial;
+}
+.gauche{
+    background-color: #C19875;
+}
+.droite{
+    background-color: #F2E3BC
+}
+h2{
+    color: #96BBBB;
+    font-family: verdana, arial;
+    font-size: 48px;
+}
