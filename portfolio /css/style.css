@@ -1,0 +1,133 @@
+h1{
+    color: #1d2424;
+    font-family: verdana, arial;
+    font-size: 48px;
+}
+body {
+    font-size: 18px;
+    color: #414535;
+    font-family: Times, arial;
+}
+.gauche{
+    background-color: #C19875;
+}
+.droite{
+    background-color: #F2E3BC
+}
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+  align-items: center;
+}
+
+nav {
+  background-color: #03183f;
+  padding: 12px 20px;
+  margin-top: 20px;
+}
+
+.lien-menu {
+  color: #f0ba0a;
+  padding: 6px 12px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.lien-menu:hover {
+  color: #b52d0e;
+  padding: 6px 12px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu-actif {
+  background-color: #3e3e41;
+  color: #ddad0d;
+  padding: 6px 12px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.menu-actif:hover {
+  background-color: #0d0547;
+  color: #ddad0d;
+  padding: 6px 12px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.bouton-cv {
+  display: inline-block;
+  margin: 16px 0;
+  padding: 12px 20px;
+  border-radius: 6px;
+  background-color: #03183f;
+  color: #f0ba0a;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.bouton-cv:hover {
+  background-color: #0d0547;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.bouton-cv:focus-visible {
+  outline: 3px solid #b52d0e;
+  outline-offset: 3px;
+}
+html
+{
+  background-color: #F2E3BC;
+  scroll-behavior: smooth;
+}
+
+   nav a {
+      color: white;
+      margin-right: 20px;
+    }
+
+    section {
+      height: 100vh;
+      padding-top: 80px;
+      font-size: 30px;
+      text-align: center;
+    }
+
+.bloc-parcours {
+  background-color: #ffffff;
+  border-left: 6px solid #03183f;
+  border-radius: 6px;
+  padding: 10px 24px;
+  margin: 20px 0;
+}
+
+.bloc-parcours h2 {
+  color: #03183f;
+  font-family: verdana, arial;
+}
+
+.bloc-parcours li {
+  margin-bottom: 8px;
+}
+
+.sous-titre {
+  font-weight: normal;
+  font-size: 18px;
+  color: #414535;
+  font-family: Times, arial;
+}
+
+.lien-link {
+  color: #03183f;
+  text-decoration: none;
+}
+
+.lien-link:hover {
+  color: #b52d0e;
+  text-decoration: none;
+}
